@@ -1,0 +1,7 @@
+MOBILE FIRST HANDOFF
+- Open README.md on your phone to review setup.
+- View the DOCX report and PPTX presentation in a compatible office app.
+- Create the GitHub repository at https://github.com/new
+- Suggested repository: AtmoSync-MicroClimate-Analytics
+- The Docker Compose Kafka/PostgreSQL setup requires a laptop/desktop with Docker Engine; Android alone is not the target runtime.
+- Do not claim the app is tested or deployed until it has actually run.
